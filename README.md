@@ -1,1 +1,1 @@
-# Caesar-Cipher game made using python
+# Caesar-Cipher game
